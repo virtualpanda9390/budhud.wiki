@@ -1,3 +1,4 @@
+## VTF
 #### You will need an image (png, jpg, etc.) to vtf converter
   - ##### Desktop App (Windows)
   - http://nemesis.thewavelength.net/index.php?c=238#p238 (Most versatile)
@@ -8,7 +9,8 @@
 
 ##### VTF Settings: "mipmaps" and or "level of detail (LOD)" should be disabled if available
 
-edit `/budhud/scripts/chapterbackgrounds.txt`
+## Steps
+1. Edit `/budhud/scripts/chapterbackgrounds.txt` to enable the other background files
 ```
 "chapters"
 {
@@ -26,7 +28,7 @@ edit `/budhud/scripts/chapterbackgrounds.txt`
 }
 ```
 
-Next populate `/budhud/materials/console/` with 4 vtf backgrounds and their `_widescreen` clones. Once done the folder will contain these files:
+2. Populate `/budhud/materials/console/` with 4 vtf backgrounds and their `_widescreen` clones. Once done the folder will contain these files:
 ```
 background_2fort.vtf
 background_2fort_widescreen.vtf
