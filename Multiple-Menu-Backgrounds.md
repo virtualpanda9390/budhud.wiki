@@ -10,7 +10,7 @@
 ##### VTF Settings: "mipmaps" and or "level of detail (LOD)" should be disabled if available
 
 ## Steps
-1. Edit `/budhud/scripts/chapterbackgrounds.txt` to enable the other background files
+##### 1. Edit `/budhud/scripts/chapterbackgrounds.txt` to enable the other background files
 ```
 "chapters"
 {
@@ -28,7 +28,7 @@
 }
 ```
 
-2. Populate `/budhud/materials/console/` with 4 vtf backgrounds and their `_widescreen` clones. Once done the folder will contain these files:
+##### 2. Populate `/budhud/materials/console/` with 4 vtf backgrounds and their `_widescreen` clones. Once done the folder will contain these files:
 ```
 background_2fort.vtf
 background_2fort_widescreen.vtf
